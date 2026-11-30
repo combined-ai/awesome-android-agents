@@ -46,6 +46,7 @@ Agents that run an observe-and-act loop on a phone.
 
 - [Mobilerun](https://github.com/droidrun/mobilerun) - (formerly DroidRun) LLM agent framework for Android and iOS phones, with a hosted cloud.
 - [mobile-use](https://github.com/minitap-ai/mobile-use) - Open-source agent that uses real Android and iOS apps.
+- [Taku OS](https://github.com/Taku-OS/taku-os) - Open-source Android ROM with a system-level agent that operates across supported apps and can be tested in an ARM64 emulator.
 - [AppAgent](https://github.com/TencentQQGYLab/AppAgent) - Tencent's multimodal agent that operates smartphone apps through taps and swipes.
 - [Mobile-Agent](https://github.com/X-PLUG/MobileAgent) - Alibaba's family of GUI agents for mobile, PC and web.
 - [Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) - Zhipu's open phone-agent model and framework.
