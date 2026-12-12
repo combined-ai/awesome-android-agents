@@ -61,6 +61,7 @@ Places an agent can get an Android device without a local emulator.
 - [Google Developer Device Platform](https://cloud.google.com/products/developer-device-platform) - Google Cloud's device farm and device streaming, successor to Firebase Test Lab.
 - [BrowserStack](https://www.browserstack.com/app-automate) - Real-device cloud for app testing.
 - [AWS Device Farm](https://aws.amazon.com/device-farm/) - Real devices billed per device-minute.
+- [Emuly](https://github.com/codewarnab/emuly) - Free, open-source Android emulator in the cloud that runs in your own GitHub Codespaces, driven by agents over a CLI, HTTP API and agent skill.
 
 ## AI-driven app testing
 
