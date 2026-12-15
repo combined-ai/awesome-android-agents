@@ -36,6 +36,7 @@ Model Context Protocol servers that give an agent tools to read and act on an An
 
 - [Phonebox](https://github.com/combined-ai/phonebox-android-mcp) - Hosted Android MCP server at `phonebox.dev/mcp` with cloud phones included; API key, phones keep their state when parked. Android only.
 - [Mobilerun MCP](https://docs.mobilerun.ai/mcp-server) - Hosted MCP server for Mobilerun Cloud phones, with OAuth.
+- [Mobilebox](https://mobilebox.dev/android-mcp-server) - Hosted MCP server for testing apps on cloud Android phones and iOS simulators, with app installation, screen inspection, taps, and screenshots.
 - [BrowserStack MCP](https://github.com/browserstack/mcp-server) - Local or hosted server for BrowserStack's device cloud: sessions, test runs and debugging.
 - [Sauce Labs MCP](https://docs.saucelabs.com/sauce-ai/sauce-mcp/) - Hosted server for Sauce Labs; device control on private devices.
 - [Kobiton MCP](https://docs.kobiton.com/ai/mcp/) - Hosted server for Kobiton's real-device cloud and test management.
