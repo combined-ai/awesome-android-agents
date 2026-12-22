@@ -100,6 +100,7 @@ The deterministic suites agents complement, or generate.
 
 ## Guides
 
+- [Android automation with Manina CLI](https://manina.ai/android-automation-cli) - A guide to checking an ADB connection and controlling one device with local commands or paid agent tasks.
 - [The best Android MCP servers in 2026](https://phonebox.dev/guides/best-android-mcp-servers) - Twelve servers compared on setup, devices, iOS and how they read the screen.
 - [How to give Claude Code an Android phone](https://phonebox.dev/guides/how-to-give-claude-code-an-android-phone) - ADB, an emulator, a local MCP server or a cloud phone, with commands.
 - [How an AI agent can use Android apps that have no API](https://phonebox.dev/guides/android-automation-with-ai) - AppFunctions, Gemini, accessibility agents and cloud phones compared.
